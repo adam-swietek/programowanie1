@@ -1,0 +1,421 @@
+﻿id,data,kategoria,opis,kwota,sklep,metoda_platnosci,miasto,rodzaj
+T0029,2026-01-02,Zakupy spożywcze,Pieczywo,234.23,Piekarnia,BLIK,Katowice,Osobiste
+T0040,2026-01-02,Jedzenie na mieście,Obiad,29.35,Restauracja,BLIK,Opole,Osobiste
+T0044,2026-01-02,Inne,Artykuły biurowe,47.54,Sklep papierniczy,Karta,Kraków,Osobiste
+T0057,2026-01-02,Jedzenie na mieście,Kawa,72.63,Kawiarnia,Karta,Katowice,Osobiste
+T0063,2026-01-02,Jedzenie na mieście,Pizza,107.35,Pizzeria,Karta,Opole,Osobiste
+T0042,2026-01-03,Zakupy spożywcze,Zakupy spożywcze,255.11,Auchan,Karta,Warszawa,Osobiste
+T0055,2026-01-03,Zdrowie,Wizyta lekarska,188.31,Przychodnia,BLIK,Opole,Wspólne
+T0004,2026-01-04,Jedzenie na mieście,Lunch,59.12,Bar,BLIK,Wrocław,Osobiste
+T0039,2026-01-04,Zakupy spożywcze,Zakupy spożywcze,150.47,Auchan,BLIK,Kraków,Osobiste
+T0046,2026-01-04,Zakupy spożywcze,Pieczywo,99.83,Piekarnia,Karta,Opole,Wspólne
+T0031,2026-01-05,Rozrywka,Wizyta,108.33,Kręgielnia,Karta,Katowice,Wspólne
+T0067,2026-01-05,Zakupy spożywcze,Zakupy spożywcze,65.17,Auchan,Karta,Wrocław,Osobiste
+T0052,2026-01-06,Transport,Opłata parkingowa,10.44,Parking,Karta,Katowice,Osobiste
+T0064,2026-01-06,Transport,Bilet kolejowy,114.13,PKP Intercity,Przelew,Kraków,Osobiste
+T0065,2026-01-06,Zakupy spożywcze,Zakupy spożywcze,204.13,Auchan,Gotówka,Kraków,Osobiste
+T0033,2026-01-07,Zakupy spożywcze,Zakupy spożywcze,144.47,Lidl,Karta,Katowice,Wspólne
+T0038,2026-01-07,Zakupy spożywcze,Pieczywo,104.46,Piekarnia,Karta,Kraków,Wspólne
+T0054,2026-01-07,Inne,Zakupy online,11.24,Sklep internetowy,BLIK,Opole,Wspólne
+T0010,2026-01-08,Rozrywka,Abonament,75.65,Streaming,Przelew,Opole,Osobiste
+T0011,2026-01-08,Zakupy spożywcze,Zakupy spożywcze,24.56,Lidl,Karta,Wrocław,Wspólne
+T0023,2026-01-08,Zakupy spożywcze,Pieczywo,214.83,Piekarnia,Karta,Kraków,Wspólne
+T0026,2026-01-08,Jedzenie na mieście,Obiad,106.23,Restauracja,Przelew,Wrocław,Wspólne
+T0068,2026-01-08,Zakupy spożywcze,Owoce i warzywa,150.35,Warzywniak,Przelew,Katowice,Osobiste
+T0027,2026-01-09,Jedzenie na mieście,Obiad,89.09,Restauracja,Karta,Katowice,Osobiste
+T0062,2026-01-09,Transport,Bilet kolejowy,108.73,PKP Intercity,BLIK,Opole,Wspólne
+T0001,2026-01-11,Zakupy spożywcze,Zakupy spożywcze,153.7,Lidl,Karta,Katowice,Osobiste
+T0024,2026-01-11,Zakupy spożywcze,Zakupy spożywcze,157.1,Lidl,Karta,Opole,Wspólne
+T0034,2026-01-12,Mieszkanie,Internet,80.05,Dostawca internetu,BLIK,Opole,Wspólne
+T0036,2026-01-12,Zakupy spożywcze,Zakupy spożywcze,84.96,Auchan,BLIK,Opole,Wspólne
+T0041,2026-01-12,Rozrywka,Wizyta,129.13,Kręgielnia,BLIK,Warszawa,Wspólne
+T0060,2026-01-12,Jedzenie na mieście,Obiad,62.55,Restauracja,Karta,Warszawa,Osobiste
+T0005,2026-01-13,Zakupy spożywcze,Owoce i warzywa,13.29,Warzywniak,Karta,Wrocław,Osobiste
+T0037,2026-01-13,Mieszkanie,Czynsz,884.3,Spółdzielnia,Karta,Katowice,Wspólne
+T0050,2026-01-13,Mieszkanie,Internet,108.38,Dostawca internetu,Karta,Kraków,Osobiste
+T0061,2026-01-13,Transport,Bilet kolejowy,89.87,PKP Intercity,Przelew,Opole,Osobiste
+T0008,2026-01-14,Jedzenie na mieście,Pizza,41.91,Pizzeria,Gotówka,Kraków,Wspólne
+T0032,2026-01-14,Jedzenie na mieście,Lunch,112.43,Bar,Karta,Warszawa,Osobiste
+T0002,2026-01-17,Mieszkanie,Czynsz,815.63,Spółdzielnia,BLIK,Katowice,Osobiste
+T0019,2026-01-17,Jedzenie na mieście,Lunch,39.93,Bar,BLIK,Kraków,Osobiste
+T0003,2026-01-18,Mieszkanie,Woda,103.94,Wodociągi,Karta,Opole,Osobiste
+T0006,2026-01-18,Rozrywka,Abonament,105.6,Streaming,Karta,Kraków,Osobiste
+T0012,2026-01-19,Jedzenie na mieście,Obiad,79.79,Restauracja,Karta,Kraków,Osobiste
+T0014,2026-01-19,Jedzenie na mieście,Lunch,20.17,Bar,Karta,Opole,Osobiste
+T0030,2026-01-19,Inne,Artykuły biurowe,57.69,Sklep papierniczy,Karta,Kraków,Wspólne
+T0066,2026-01-19,Mieszkanie,Woda,124.96,Wodociągi,Karta,Katowice,Wspólne
+T0020,2026-01-20,Odzież,Obuwie,153.9,Sklep obuwniczy,Karta,Opole,Osobiste
+T0059,2026-01-20,Jedzenie na mieście,Obiad,89.5,Restauracja,Karta,Kraków,Wspólne
+T0007,2026-01-21,Zakupy spożywcze,Zakupy spożywcze,57.48,Biedronka,Karta,Opole,Osobiste
+T0009,2026-01-21,Rozrywka,Wizyta,83.58,Kręgielnia,Karta,Kraków,Wspólne
+T0053,2026-01-21,Mieszkanie,Prąd,190.2,Dostawca energii,Karta,Warszawa,Osobiste
+T0058,2026-01-21,Zdrowie,Artykuły higieniczne,21.14,Drogeria,BLIK,Warszawa,Wspólne
+T0070,2026-01-21,Zakupy spożywcze,Owoce i warzywa,173.24,Warzywniak,BLIK,Kraków,Osobiste
+T0017,2026-01-22,Zakupy spożywcze,Zakupy spożywcze,166.84,Biedronka,Karta,Wrocław,Osobiste
+T0047,2026-01-22,Rozrywka,Wizyta,100.19,Kręgielnia,Karta,Katowice,Wspólne
+T0018,2026-01-23,Inne,Artykuły biurowe,97.43,Sklep papierniczy,Karta,Katowice,Osobiste
+T0022,2026-01-23,Jedzenie na mieście,Obiad,69.11,Restauracja,Karta,Katowice,Osobiste
+T0015,2026-01-24,Jedzenie na mieście,Lunch,79.26,Bar,Przelew,Wrocław,Wspólne
+T0049,2026-01-24,Zakupy spożywcze,Owoce i warzywa,80.15,Warzywniak,Karta,Kraków,Wspólne
+T0021,2026-01-25,Rozrywka,Bilet do kina,17.78,Kino,Karta,Kraków,Wspólne
+T0069,2026-01-25,Mieszkanie,Czynsz,789.97,Spółdzielnia,Karta,Wrocław,Wspólne
+T0043,2026-01-26,Mieszkanie,Czynsz,673.7,Spółdzielnia,Karta,Wrocław,Osobiste
+T0048,2026-01-27,Jedzenie na mieście,Obiad,33.22,Restauracja,Karta,Wrocław,Osobiste
+T0051,2026-01-27,Transport,Bilet kolejowy,177.08,PKP Intercity,Karta,Wrocław,Wspólne
+T0056,2026-01-27,Jedzenie na mieście,Obiad,33.24,Restauracja,Karta,Katowice,Wspólne
+T0045,2026-01-29,Zdrowie,Wizyta lekarska,125.95,Przychodnia,Gotówka,Opole,Osobiste
+T0016,2026-01-30,Jedzenie na mieście,Pizza,77.75,Pizzeria,Karta,Katowice,Osobiste
+T0013,2026-01-31,Zakupy spożywcze,Owoce i warzywa,80.25,Warzywniak,Przelew,Opole,Osobiste
+T0025,2026-01-31,Transport,Bilet kolejowy,43.85,PKP Intercity,Karta,Kraków,Osobiste
+T0028,2026-01-31,Mieszkanie,Internet,56.6,Dostawca internetu,Karta,Katowice,Osobiste
+T0035,2026-01-31,Inne,Naprawa,24.91,Serwis,BLIK,Wrocław,Wspólne
+T0075,2026-02-01,Zakupy spożywcze,Zakupy spożywcze,204.49,Lidl,Karta,Opole,Wspólne
+T0089,2026-02-01,Transport,Bilet komunikacji,107.57,MPK,Karta,Kraków,Wspólne
+T0091,2026-02-01,Mieszkanie,Prąd,244.3,Dostawca energii,Karta,Wrocław,Osobiste
+T0104,2026-02-01,Zakupy spożywcze,Pieczywo,203.04,Piekarnia,Karta,Warszawa,Osobiste
+T0127,2026-02-01,Jedzenie na mieście,Lunch,87.62,Bar,BLIK,Katowice,Wspólne
+T0134,2026-02-01,Zakupy spożywcze,Owoce i warzywa,171.69,Warzywniak,BLIK,Kraków,Osobiste
+T0100,2026-02-02,Transport,Paliwo,77.56,Orlen,Karta,Opole,Wspólne
+T0107,2026-02-02,Rozrywka,Bilet do kina,45.76,Kino,Gotówka,Katowice,Osobiste
+T0128,2026-02-02,Jedzenie na mieście,Lunch,85.61,Bar,BLIK,Kraków,Wspólne
+T0130,2026-02-02,Zakupy spożywcze,Zakupy spożywcze,225.77,Biedronka,Przelew,Warszawa,Osobiste
+T0136,2026-02-02,Transport,Paliwo,49.41,Orlen,Karta,Wrocław,Osobiste
+T0078,2026-02-03,Rozrywka,Książka,40.72,Księgarnia,Karta,Opole,Osobiste
+T0090,2026-02-03,Zakupy spożywcze,Pieczywo,116.45,Piekarnia,Karta,Wrocław,Wspólne
+T0138,2026-02-03,Inne,Artykuły biurowe,140.72,Sklep papierniczy,Karta,Wrocław,Wspólne
+T0087,2026-02-04,Jedzenie na mieście,Pizza,39.02,Pizzeria,Gotówka,Opole,Wspólne
+T0088,2026-02-05,Transport,Paliwo,20.45,Orlen,Karta,Wrocław,Osobiste
+T0093,2026-02-06,Zdrowie,Wizyta lekarska,36.6,Przychodnia,Karta,Katowice,Wspólne
+T0098,2026-02-06,Zakupy spożywcze,Owoce i warzywa,199.95,Warzywniak,BLIK,Kraków,Wspólne
+T0072,2026-02-07,Jedzenie na mieście,Lunch,79.28,Bar,Przelew,Wrocław,Wspólne
+T0119,2026-02-07,Inne,Naprawa,48.94,Serwis,Karta,Kraków,Osobiste
+T0094,2026-02-08,Zakupy spożywcze,Zakupy spożywcze,32.99,Biedronka,Karta,Kraków,Wspólne
+T0080,2026-02-09,Zdrowie,Artykuły higieniczne,219.27,Drogeria,BLIK,Wrocław,Wspólne
+T0113,2026-02-09,Zakupy spożywcze,Zakupy spożywcze,41.45,Biedronka,Karta,Opole,Osobiste
+T0079,2026-02-10,Jedzenie na mieście,Obiad,59.07,Restauracja,Przelew,Wrocław,Osobiste
+T0129,2026-02-10,Zakupy spożywcze,Zakupy spożywcze,158.73,Auchan,Karta,Opole,Wspólne
+T0124,2026-02-11,Jedzenie na mieście,Obiad,53.57,Restauracja,Karta,Katowice,Wspólne
+T0071,2026-02-12,Zakupy spożywcze,Zakupy spożywcze,206.35,Auchan,BLIK,Katowice,Osobiste
+T0099,2026-02-12,Transport,Opłata parkingowa,10.5,Parking,Karta,Wrocław,Osobiste
+T0131,2026-02-12,Rozrywka,Wizyta,132.98,Kręgielnia,Przelew,Kraków,Osobiste
+T0137,2026-02-12,Transport,Opłata parkingowa,71.78,Parking,Karta,Wrocław,Wspólne
+T0109,2026-02-13,Mieszkanie,Prąd,135.31,Dostawca energii,Karta,Opole,Osobiste
+T0121,2026-02-13,Zdrowie,Leki,81.5,Apteka,BLIK,Kraków,Wspólne
+T0133,2026-02-13,Rozrywka,Wizyta,38.53,Kręgielnia,Przelew,Katowice,Osobiste
+T0126,2026-02-14,Transport,Bilet komunikacji,172.52,MPK,Karta,Wrocław,Wspólne
+T0135,2026-02-14,Transport,Opłata parkingowa,82.55,Parking,BLIK,Opole,Wspólne
+T0116,2026-02-15,Mieszkanie,Prąd,140.67,Dostawca energii,Karta,Warszawa,Wspólne
+T0083,2026-02-16,Zakupy spożywcze,Zakupy spożywcze,169.61,Biedronka,Karta,Wrocław,Wspólne
+T0114,2026-02-16,Transport,Bilet komunikacji,135.35,MPK,Karta,Wrocław,Wspólne
+T0123,2026-02-16,Odzież,Obuwie,283.33,Sklep obuwniczy,BLIK,Kraków,Osobiste
+T0132,2026-02-16,Rozrywka,Abonament,121.58,Streaming,Karta,Katowice,Wspólne
+T0076,2026-02-18,Zdrowie,Leki,141.77,Apteka,Karta,Opole,Osobiste
+T0125,2026-02-18,Jedzenie na mieście,Obiad,98.11,Restauracja,BLIK,Kraków,Osobiste
+T0082,2026-02-19,Zakupy spożywcze,Zakupy spożywcze,36.87,Auchan,BLIK,Kraków,Osobiste
+T0086,2026-02-19,Rozrywka,Wizyta,123.45,Kręgielnia,Karta,Warszawa,Wspólne
+T0103,2026-02-19,Zakupy spożywcze,Pieczywo,165.83,Piekarnia,BLIK,Katowice,Osobiste
+T0073,2026-02-20,Zakupy spożywcze,Zakupy spożywcze,237.57,Auchan,Karta,Opole,Osobiste
+T0085,2026-02-20,Jedzenie na mieście,Kawa,67.24,Kawiarnia,Karta,Kraków,Wspólne
+T0102,2026-02-20,Inne,Zakupy online,75.51,Sklep internetowy,Przelew,Kraków,Wspólne
+T0122,2026-02-21,Zakupy spożywcze,Pieczywo,119.84,Piekarnia,BLIK,Katowice,Wspólne
+T0139,2026-02-21,Zakupy spożywcze,Zakupy spożywcze,284.21,Auchan,Karta,Wrocław,Osobiste
+T0074,2026-02-22,Zdrowie,Artykuły higieniczne,123.58,Drogeria,Przelew,Wrocław,Osobiste
+T0084,2026-02-22,Transport,Bilet komunikacji,158.2,MPK,BLIK,Opole,Osobiste
+T0092,2026-02-22,Inne,Naprawa,9.93,Serwis,Karta,Wrocław,Osobiste
+T0097,2026-02-22,Rozrywka,Wizyta,18.76,Kręgielnia,BLIK,Kraków,Osobiste
+T0115,2026-02-22,Zakupy spożywcze,Zakupy spożywcze,16.77,Biedronka,Przelew,Kraków,Wspólne
+T0111,2026-02-23,Transport,Opłata parkingowa,93.44,Parking,Karta,Kraków,Wspólne
+T0117,2026-02-23,Jedzenie na mieście,Pizza,85.17,Pizzeria,Przelew,Katowice,Osobiste
+T0077,2026-02-24,Zakupy spożywcze,Zakupy spożywcze,75.82,Lidl,Karta,Wrocław,Osobiste
+T0108,2026-02-24,Mieszkanie,Czynsz,843.2,Spółdzielnia,Karta,Katowice,Wspólne
+T0110,2026-02-24,Zdrowie,Wizyta lekarska,191.81,Przychodnia,Karta,Opole,Wspólne
+T0118,2026-02-24,Zdrowie,Leki,220.79,Apteka,Karta,Kraków,Wspólne
+T0140,2026-02-25,Mieszkanie,Czynsz,836.7,Spółdzielnia,Karta,Warszawa,Wspólne
+T0096,2026-02-26,Zakupy spożywcze,Pieczywo,81.66,Piekarnia,Karta,Opole,Osobiste
+T0101,2026-02-26,Zakupy spożywcze,Zakupy spożywcze,111.96,Biedronka,Przelew,Katowice,Osobiste
+T0081,2026-02-27,Inne,Zakupy online,46.21,Sklep internetowy,Gotówka,Opole,Osobiste
+T0095,2026-02-27,Mieszkanie,Woda,122.72,Wodociągi,BLIK,Wrocław,Wspólne
+T0105,2026-02-27,Rozrywka,Książka,43.01,Księgarnia,Karta,Warszawa,Wspólne
+T0120,2026-02-27,Zakupy spożywcze,Zakupy spożywcze,23.86,Auchan,BLIK,Wrocław,Osobiste
+T0106,2026-02-28,Zakupy spożywcze,Zakupy spożywcze,187.1,Auchan,BLIK,Katowice,Osobiste
+T0112,2026-02-28,Zakupy spożywcze,Zakupy spożywcze,184.08,Biedronka,Karta,Kraków,Osobiste
+T0162,2026-03-01,Zdrowie,Artykuły higieniczne,249.88,Drogeria,Karta,Katowice,Osobiste
+T0164,2026-03-01,Zakupy spożywcze,Owoce i warzywa,202.07,Warzywniak,BLIK,Katowice,Osobiste
+T0205,2026-03-01,Jedzenie na mieście,Pizza,90.3,Pizzeria,Gotówka,Katowice,Osobiste
+T0149,2026-03-02,Zakupy spożywcze,Zakupy spożywcze,29.86,Biedronka,Przelew,Kraków,Osobiste
+T0151,2026-03-03,Mieszkanie,Woda,141.6,Wodociągi,Karta,Warszawa,Wspólne
+T0195,2026-03-03,Transport,Bilet kolejowy,35.86,PKP Intercity,BLIK,Opole,Osobiste
+T0210,2026-03-03,Inne,Naprawa,59.19,Serwis,Karta,Kraków,Wspólne
+T0142,2026-03-04,Zakupy spożywcze,Zakupy spożywcze,180.53,Lidl,Karta,Warszawa,Osobiste
+T0148,2026-03-04,Jedzenie na mieście,Lunch,94.4,Bar,Gotówka,Kraków,Osobiste
+T0175,2026-03-04,Mieszkanie,Prąd,248.49,Dostawca energii,Karta,Warszawa,Osobiste
+T0197,2026-03-04,Zakupy spożywcze,Zakupy spożywcze,188.14,Biedronka,Karta,Wrocław,Wspólne
+T0201,2026-03-04,Zdrowie,Wizyta lekarska,81.24,Przychodnia,Karta,Kraków,Osobiste
+T0143,2026-03-05,Zakupy spożywcze,Owoce i warzywa,13.36,Warzywniak,BLIK,Katowice,Wspólne
+T0183,2026-03-06,Zakupy spożywcze,Pieczywo,126.44,Piekarnia,Przelew,Katowice,Osobiste
+T0191,2026-03-06,Inne,Artykuły biurowe,152.16,Sklep papierniczy,BLIK,Katowice,Wspólne
+T0192,2026-03-06,Jedzenie na mieście,Kawa,18.83,Kawiarnia,Karta,Opole,Osobiste
+T0160,2026-03-07,Zakupy spożywcze,Zakupy spożywcze,141.35,Biedronka,Gotówka,Opole,Osobiste
+T0180,2026-03-07,Inne,Artykuły biurowe,73.45,Sklep papierniczy,Karta,Warszawa,Osobiste
+T0189,2026-03-07,Mieszkanie,Czynsz,880.12,Spółdzielnia,BLIK,Katowice,Osobiste
+T0204,2026-03-07,Zakupy spożywcze,Zakupy spożywcze,29.81,Auchan,Karta,Kraków,Osobiste
+T0161,2026-03-08,Mieszkanie,Czynsz,602.8,Spółdzielnia,BLIK,Wrocław,Wspólne
+T0202,2026-03-08,Mieszkanie,Internet,64.15,Dostawca internetu,Karta,Wrocław,Osobiste
+T0194,2026-03-09,Rozrywka,Wizyta,51.68,Kręgielnia,Karta,Wrocław,Osobiste
+T0203,2026-03-09,Zakupy spożywcze,Pieczywo,217.15,Piekarnia,BLIK,Warszawa,Wspólne
+T0165,2026-03-10,Zakupy spożywcze,Zakupy spożywcze,227.18,Lidl,Karta,Katowice,Wspólne
+T0167,2026-03-10,Mieszkanie,Prąd,174.64,Dostawca energii,Karta,Wrocław,Wspólne
+T0174,2026-03-10,Jedzenie na mieście,Lunch,87.18,Bar,Karta,Katowice,Osobiste
+T0199,2026-03-10,Zdrowie,Wizyta lekarska,99.29,Przychodnia,BLIK,Opole,Osobiste
+T0152,2026-03-11,Mieszkanie,Woda,65.39,Wodociągi,BLIK,Warszawa,Wspólne
+T0179,2026-03-11,Mieszkanie,Internet,67.48,Dostawca internetu,Przelew,Warszawa,Wspólne
+T0144,2026-03-12,Inne,Zakupy online,83.41,Sklep internetowy,BLIK,Warszawa,Osobiste
+T0147,2026-03-12,Transport,Opłata parkingowa,73.64,Parking,Karta,Kraków,Osobiste
+T0153,2026-03-12,Jedzenie na mieście,Kawa,77.87,Kawiarnia,Karta,Opole,Osobiste
+T0154,2026-03-12,Inne,Naprawa,138.38,Serwis,Karta,Opole,Osobiste
+T0193,2026-03-12,Transport,Paliwo,73.47,Orlen,BLIK,Katowice,Wspólne
+T0163,2026-03-13,Jedzenie na mieście,Lunch,96.7,Bar,Karta,Opole,Wspólne
+T0156,2026-03-15,Jedzenie na mieście,Lunch,30.06,Bar,Karta,Katowice,Wspólne
+T0169,2026-03-15,Jedzenie na mieście,Obiad,113.41,Restauracja,BLIK,Warszawa,Wspólne
+T0196,2026-03-15,Zakupy spożywcze,Zakupy spożywcze,70.07,Auchan,Gotówka,Katowice,Osobiste
+T0158,2026-03-16,Jedzenie na mieście,Lunch,31.87,Bar,BLIK,Wrocław,Osobiste
+T0181,2026-03-17,Odzież,Ubrania,225.36,Sklep odzieżowy,BLIK,Katowice,Osobiste
+T0185,2026-03-17,Zakupy spożywcze,Zakupy spożywcze,118.99,Lidl,BLIK,Wrocław,Wspólne
+T0200,2026-03-17,Rozrywka,Książka,115.45,Księgarnia,Karta,Wrocław,Wspólne
+T0177,2026-03-18,Zakupy spożywcze,Zakupy spożywcze,228.0,Biedronka,Przelew,Warszawa,Osobiste
+T0188,2026-03-18,Transport,Bilet kolejowy,109.49,PKP Intercity,BLIK,Kraków,Wspólne
+T0157,2026-03-19,Zakupy spożywcze,Zakupy spożywcze,172.9,Biedronka,Karta,Warszawa,Osobiste
+T0186,2026-03-19,Transport,Paliwo,163.5,Orlen,BLIK,Opole,Wspólne
+T0172,2026-03-20,Mieszkanie,Prąd,206.21,Dostawca energii,Karta,Wrocław,Osobiste
+T0178,2026-03-21,Zakupy spożywcze,Zakupy spożywcze,138.64,Auchan,Karta,Wrocław,Osobiste
+T0208,2026-03-21,Odzież,Ubrania,316.8,Sklep odzieżowy,Karta,Wrocław,Wspólne
+T0146,2026-03-22,Mieszkanie,Czynsz,677.98,Spółdzielnia,Karta,Opole,Osobiste
+T0166,2026-03-22,Zakupy spożywcze,Zakupy spożywcze,146.95,Lidl,Karta,Kraków,Osobiste
+T0187,2026-03-22,Zakupy spożywcze,Zakupy spożywcze,107.65,Biedronka,BLIK,Kraków,Osobiste
+T0198,2026-03-22,Inne,Naprawa,65.25,Serwis,Karta,Wrocław,Osobiste
+T0145,2026-03-23,Odzież,Obuwie,322.21,Sklep obuwniczy,BLIK,Katowice,Wspólne
+T0155,2026-03-24,Transport,Opłata parkingowa,150.77,Parking,Przelew,Warszawa,Osobiste
+T0171,2026-03-24,Jedzenie na mieście,Kawa,99.01,Kawiarnia,Karta,Opole,Wspólne
+T0173,2026-03-24,Transport,Opłata parkingowa,94.87,Parking,Karta,Katowice,Osobiste
+T0190,2026-03-24,Jedzenie na mieście,Lunch,48.85,Bar,Karta,Warszawa,Osobiste
+T0168,2026-03-25,Transport,Opłata parkingowa,104.98,Parking,Karta,Kraków,Wspólne
+T0141,2026-03-26,Transport,Opłata parkingowa,110.21,Parking,BLIK,Opole,Wspólne
+T0159,2026-03-26,Mieszkanie,Internet,132.7,Dostawca internetu,Karta,Opole,Wspólne
+T0206,2026-03-26,Zakupy spożywcze,Zakupy spożywcze,69.66,Biedronka,Karta,Wrocław,Osobiste
+T0207,2026-03-26,Jedzenie na mieście,Lunch,42.35,Bar,BLIK,Warszawa,Osobiste
+T0209,2026-03-26,Zdrowie,Artykuły higieniczne,171.66,Drogeria,Przelew,Wrocław,Wspólne
+T0176,2026-03-28,Zakupy spożywcze,Zakupy spożywcze,178.22,Biedronka,BLIK,Kraków,Osobiste
+T0170,2026-03-29,Zakupy spożywcze,Zakupy spożywcze,100.51,Auchan,BLIK,Opole,Osobiste
+T0182,2026-03-29,Inne,Zakupy online,104.35,Sklep internetowy,Gotówka,Katowice,Osobiste
+T0150,2026-03-30,Mieszkanie,Internet,49.45,Dostawca internetu,BLIK,Kraków,Osobiste
+T0184,2026-03-31,Jedzenie na mieście,Obiad,106.24,Restauracja,Karta,Wrocław,Osobiste
+T0214,2026-04-01,Zakupy spożywcze,Owoce i warzywa,229.31,Warzywniak,Karta,Opole,Wspólne
+T0256,2026-04-01,Jedzenie na mieście,Kawa,88.94,Kawiarnia,Karta,Kraków,Wspólne
+T0271,2026-04-01,Odzież,Obuwie,190.65,Sklep obuwniczy,Gotówka,Wrocław,Osobiste
+T0211,2026-04-02,Mieszkanie,Czynsz,826.47,Spółdzielnia,Gotówka,Opole,Wspólne
+T0218,2026-04-02,Zakupy spożywcze,Zakupy spożywcze,83.41,Biedronka,Karta,Kraków,Wspólne
+T0222,2026-04-02,Zakupy spożywcze,Zakupy spożywcze,20.16,Auchan,BLIK,Katowice,Wspólne
+T0242,2026-04-02,Rozrywka,Bilet do kina,124.39,Kino,Karta,Katowice,Osobiste
+T0264,2026-04-02,Transport,Paliwo,22.36,Orlen,Karta,Kraków,Osobiste
+T0280,2026-04-02,Rozrywka,Bilet do kina,125.03,Kino,Gotówka,Opole,Osobiste
+T0212,2026-04-03,Zakupy spożywcze,Zakupy spożywcze,267.76,Biedronka,BLIK,Kraków,Osobiste
+T0220,2026-04-03,Zdrowie,Leki,68.38,Apteka,Karta,Warszawa,Wspólne
+T0233,2026-04-03,Jedzenie na mieście,Pizza,81.61,Pizzeria,BLIK,Warszawa,Osobiste
+T0248,2026-04-03,Zakupy spożywcze,Owoce i warzywa,163.55,Warzywniak,BLIK,Opole,Wspólne
+T0252,2026-04-05,Jedzenie na mieście,Pizza,64.33,Pizzeria,Przelew,Wrocław,Osobiste
+T0257,2026-04-05,Jedzenie na mieście,Lunch,56.89,Bar,BLIK,Katowice,Wspólne
+T0258,2026-04-05,Jedzenie na mieście,Kawa,92.33,Kawiarnia,Gotówka,Wrocław,Osobiste
+T0260,2026-04-05,Jedzenie na mieście,Obiad,84.56,Restauracja,Karta,Katowice,Osobiste
+T0221,2026-04-06,Rozrywka,Bilet do kina,47.37,Kino,Karta,Kraków,Osobiste
+T0219,2026-04-07,Odzież,Ubrania,268.51,Sklep odzieżowy,BLIK,Warszawa,Osobiste
+T0228,2026-04-07,Jedzenie na mieście,Pizza,27.13,Pizzeria,Gotówka,Warszawa,Wspólne
+T0269,2026-04-07,Odzież,Ubrania,221.03,Sklep odzieżowy,BLIK,Katowice,Osobiste
+T0273,2026-04-07,Jedzenie na mieście,Obiad,12.77,Restauracja,Karta,Wrocław,Osobiste
+T0215,2026-04-11,Zakupy spożywcze,Owoce i warzywa,272.71,Warzywniak,BLIK,Opole,Wspólne
+T0239,2026-04-11,Jedzenie na mieście,Obiad,18.72,Restauracja,Gotówka,Opole,Osobiste
+T0245,2026-04-12,Transport,Bilet komunikacji,149.97,MPK,BLIK,Katowice,Wspólne
+T0255,2026-04-12,Zakupy spożywcze,Pieczywo,205.85,Piekarnia,Karta,Katowice,Wspólne
+T0270,2026-04-12,Transport,Bilet komunikacji,112.75,MPK,Karta,Warszawa,Wspólne
+T0272,2026-04-12,Mieszkanie,Prąd,265.63,Dostawca energii,Karta,Warszawa,Wspólne
+T0217,2026-04-13,Mieszkanie,Woda,124.22,Wodociągi,Karta,Warszawa,Osobiste
+T0227,2026-04-13,Transport,Paliwo,110.97,Orlen,Karta,Opole,Osobiste
+T0230,2026-04-13,Jedzenie na mieście,Pizza,105.27,Pizzeria,Gotówka,Katowice,Osobiste
+T0253,2026-04-13,Zakupy spożywcze,Owoce i warzywa,117.87,Warzywniak,Karta,Katowice,Wspólne
+T0246,2026-04-14,Zakupy spożywcze,Zakupy spożywcze,231.45,Biedronka,Karta,Opole,Osobiste
+T0240,2026-04-15,Zakupy spożywcze,Zakupy spożywcze,160.73,Biedronka,BLIK,Katowice,Osobiste
+T0251,2026-04-15,Transport,Bilet komunikacji,6.93,MPK,Karta,Opole,Wspólne
+T0261,2026-04-15,Zakupy spożywcze,Zakupy spożywcze,157.72,Lidl,Przelew,Katowice,Wspólne
+T0231,2026-04-16,Jedzenie na mieście,Kawa,91.99,Kawiarnia,Karta,Kraków,Wspólne
+T0263,2026-04-16,Odzież,Ubrania,106.38,Sklep odzieżowy,Karta,Katowice,Wspólne
+T0275,2026-04-16,Jedzenie na mieście,Obiad,98.65,Restauracja,Gotówka,Wrocław,Osobiste
+T0243,2026-04-17,Zakupy spożywcze,Pieczywo,152.28,Piekarnia,Gotówka,Kraków,Wspólne
+T0266,2026-04-17,Transport,Opłata parkingowa,34.27,Parking,Karta,Opole,Wspólne
+T0268,2026-04-18,Odzież,Obuwie,344.5,Sklep obuwniczy,BLIK,Wrocław,Wspólne
+T0223,2026-04-19,Zdrowie,Artykuły higieniczne,77.06,Drogeria,BLIK,Opole,Osobiste
+T0224,2026-04-19,Odzież,Obuwie,292.43,Sklep obuwniczy,BLIK,Katowice,Osobiste
+T0235,2026-04-19,Zakupy spożywcze,Zakupy spożywcze,221.41,Biedronka,Przelew,Katowice,Wspólne
+T0259,2026-04-19,Zakupy spożywcze,Zakupy spożywcze,147.23,Auchan,Karta,Warszawa,Wspólne
+T0216,2026-04-20,Odzież,Obuwie,260.36,Sklep obuwniczy,BLIK,Warszawa,Osobiste
+T0249,2026-04-20,Mieszkanie,Internet,112.82,Dostawca internetu,Karta,Opole,Osobiste
+T0250,2026-04-21,Zakupy spożywcze,Pieczywo,222.54,Piekarnia,BLIK,Kraków,Wspólne
+T0267,2026-04-21,Jedzenie na mieście,Lunch,22.99,Bar,Karta,Kraków,Osobiste
+T0226,2026-04-22,Mieszkanie,Internet,89.81,Dostawca internetu,Karta,Opole,Wspólne
+T0229,2026-04-22,Zakupy spożywcze,Pieczywo,163.02,Piekarnia,Przelew,Kraków,Wspólne
+T0232,2026-04-22,Zakupy spożywcze,Pieczywo,45.63,Piekarnia,BLIK,Wrocław,Wspólne
+T0241,2026-04-22,Zakupy spożywcze,Pieczywo,153.42,Piekarnia,BLIK,Wrocław,Osobiste
+T0234,2026-04-23,Zakupy spożywcze,Zakupy spożywcze,161.46,Lidl,BLIK,Kraków,Wspólne
+T0237,2026-04-23,Zakupy spożywcze,Zakupy spożywcze,48.72,Lidl,Karta,Wrocław,Osobiste
+T0247,2026-04-23,Zakupy spożywcze,Zakupy spożywcze,53.29,Lidl,BLIK,Kraków,Wspólne
+T0274,2026-04-23,Jedzenie na mieście,Pizza,57.29,Pizzeria,Przelew,Kraków,Osobiste
+T0213,2026-04-25,Odzież,Obuwie,113.9,Sklep obuwniczy,Karta,Kraków,Wspólne
+T0265,2026-04-25,Zakupy spożywcze,Pieczywo,105.54,Piekarnia,BLIK,Wrocław,Osobiste
+T0254,2026-04-26,Inne,Artykuły biurowe,25.95,Sklep papierniczy,BLIK,Warszawa,Wspólne
+T0276,2026-04-26,Transport,Bilet komunikacji,120.93,MPK,BLIK,Kraków,Osobiste
+T0278,2026-04-26,Rozrywka,Abonament,48.71,Streaming,Karta,Katowice,Osobiste
+T0236,2026-04-28,Inne,Artykuły biurowe,88.32,Sklep papierniczy,Karta,Wrocław,Osobiste
+T0244,2026-04-28,Transport,Bilet komunikacji,17.37,MPK,Gotówka,Opole,Osobiste
+T0279,2026-04-28,Transport,Bilet kolejowy,46.46,PKP Intercity,Karta,Wrocław,Wspólne
+T0225,2026-04-29,Zdrowie,Wizyta lekarska,255.16,Przychodnia,BLIK,Opole,Wspólne
+T0238,2026-04-29,Odzież,Ubrania,352.61,Sklep odzieżowy,BLIK,Opole,Wspólne
+T0277,2026-04-29,Zakupy spożywcze,Zakupy spożywcze,93.81,Lidl,Przelew,Katowice,Wspólne
+T0262,2026-04-30,Rozrywka,Książka,96.92,Księgarnia,BLIK,Opole,Wspólne
+T0295,2026-05-01,Zakupy spożywcze,Owoce i warzywa,23.07,Warzywniak,Karta,Opole,Osobiste
+T0296,2026-05-02,Transport,Bilet komunikacji,174.8,MPK,BLIK,Opole,Wspólne
+T0285,2026-05-03,Mieszkanie,Prąd,233.29,Dostawca energii,Karta,Opole,Osobiste
+T0300,2026-05-03,Rozrywka,Wizyta,21.02,Kręgielnia,Gotówka,Warszawa,Wspólne
+T0306,2026-05-03,Zakupy spożywcze,Pieczywo,106.78,Piekarnia,Gotówka,Kraków,Osobiste
+T0315,2026-05-03,Zakupy spożywcze,Owoce i warzywa,124.99,Warzywniak,BLIK,Kraków,Wspólne
+T0330,2026-05-03,Zakupy spożywcze,Pieczywo,254.92,Piekarnia,Przelew,Kraków,Osobiste
+T0341,2026-05-03,Zakupy spożywcze,Pieczywo,197.38,Piekarnia,Karta,Warszawa,Osobiste
+T0281,2026-05-04,Rozrywka,Bilet do kina,29.49,Kino,BLIK,Opole,Wspólne
+T0305,2026-05-04,Jedzenie na mieście,Pizza,63.5,Pizzeria,BLIK,Opole,Wspólne
+T0319,2026-05-04,Zakupy spożywcze,Zakupy spożywcze,45.51,Biedronka,Gotówka,Katowice,Wspólne
+T0348,2026-05-04,Rozrywka,Abonament,57.89,Streaming,Karta,Opole,Osobiste
+T0325,2026-05-05,Zakupy spożywcze,Zakupy spożywcze,121.89,Lidl,BLIK,Wrocław,Osobiste
+T0343,2026-05-05,Mieszkanie,Czynsz,596.54,Spółdzielnia,Karta,Opole,Wspólne
+T0345,2026-05-05,Zakupy spożywcze,Zakupy spożywcze,190.89,Lidl,Karta,Warszawa,Osobiste
+T0329,2026-05-06,Odzież,Obuwie,306.84,Sklep obuwniczy,Karta,Opole,Wspólne
+T0292,2026-05-07,Zakupy spożywcze,Owoce i warzywa,63.45,Warzywniak,Karta,Warszawa,Osobiste
+T0318,2026-05-07,Transport,Bilet komunikacji,53.15,MPK,BLIK,Katowice,Wspólne
+T0328,2026-05-07,Zdrowie,Wizyta lekarska,252.04,Przychodnia,Karta,Warszawa,Osobiste
+T0338,2026-05-07,Transport,Bilet kolejowy,189.64,PKP Intercity,BLIK,Opole,Osobiste
+T0346,2026-05-07,Inne,Artykuły biurowe,146.09,Sklep papierniczy,Karta,Opole,Wspólne
+T0350,2026-05-08,Zakupy spożywcze,Zakupy spożywcze,112.06,Biedronka,Gotówka,Kraków,Osobiste
+T0297,2026-05-09,Rozrywka,Abonament,60.75,Streaming,Gotówka,Opole,Osobiste
+T0335,2026-05-09,Rozrywka,Wizyta,77.8,Kręgielnia,Karta,Katowice,Wspólne
+T0294,2026-05-10,Zakupy spożywcze,Owoce i warzywa,46.01,Warzywniak,Przelew,Kraków,Wspólne
+T0323,2026-05-10,Transport,Paliwo,193.95,Orlen,Karta,Wrocław,Wspólne
+T0324,2026-05-10,Zdrowie,Leki,127.29,Apteka,BLIK,Warszawa,Osobiste
+T0291,2026-05-11,Zdrowie,Leki,192.01,Apteka,Karta,Warszawa,Osobiste
+T0302,2026-05-11,Rozrywka,Bilet do kina,23.59,Kino,Karta,Wrocław,Osobiste
+T0303,2026-05-11,Zakupy spożywcze,Zakupy spożywcze,32.9,Lidl,Karta,Warszawa,Wspólne
+T0327,2026-05-13,Zakupy spożywcze,Owoce i warzywa,103.07,Warzywniak,BLIK,Katowice,Wspólne
+T0336,2026-05-13,Zakupy spożywcze,Zakupy spożywcze,54.78,Lidl,Karta,Wrocław,Osobiste
+T0342,2026-05-13,Zdrowie,Wizyta lekarska,121.1,Przychodnia,Karta,Warszawa,Osobiste
+T0304,2026-05-14,Zakupy spożywcze,Zakupy spożywcze,113.11,Auchan,BLIK,Wrocław,Wspólne
+T0317,2026-05-14,Jedzenie na mieście,Lunch,73.0,Bar,Karta,Katowice,Wspólne
+T0301,2026-05-16,Odzież,Ubrania,259.44,Sklep odzieżowy,Karta,Kraków,Osobiste
+T0326,2026-05-16,Zakupy spożywcze,Zakupy spożywcze,202.63,Lidl,BLIK,Kraków,Osobiste
+T0333,2026-05-16,Zakupy spożywcze,Zakupy spożywcze,146.94,Auchan,Karta,Wrocław,Wspólne
+T0349,2026-05-16,Zakupy spożywcze,Zakupy spożywcze,170.48,Auchan,BLIK,Opole,Osobiste
+T0283,2026-05-17,Rozrywka,Wizyta,48.67,Kręgielnia,BLIK,Wrocław,Wspólne
+T0308,2026-05-17,Inne,Artykuły biurowe,154.61,Sklep papierniczy,BLIK,Opole,Osobiste
+T0310,2026-05-17,Zakupy spożywcze,Zakupy spożywcze,233.92,Biedronka,BLIK,Katowice,Osobiste
+T0340,2026-05-17,Zakupy spożywcze,Zakupy spożywcze,54.61,Lidl,BLIK,Warszawa,Wspólne
+T0282,2026-05-18,Inne,Zakupy online,186.76,Sklep internetowy,Karta,Wrocław,Osobiste
+T0322,2026-05-18,Jedzenie na mieście,Obiad,118.52,Restauracja,BLIK,Wrocław,Osobiste
+T0344,2026-05-18,Mieszkanie,Internet,63.67,Dostawca internetu,Gotówka,Wrocław,Wspólne
+T0314,2026-05-19,Transport,Bilet komunikacji,44.34,MPK,Karta,Kraków,Osobiste
+T0286,2026-05-20,Jedzenie na mieście,Obiad,51.58,Restauracja,Karta,Kraków,Osobiste
+T0288,2026-05-20,Zakupy spożywcze,Zakupy spożywcze,148.07,Auchan,Karta,Warszawa,Osobiste
+T0289,2026-05-20,Jedzenie na mieście,Obiad,75.02,Restauracja,Karta,Katowice,Wspólne
+T0307,2026-05-20,Zdrowie,Wizyta lekarska,94.16,Przychodnia,BLIK,Opole,Wspólne
+T0331,2026-05-20,Inne,Naprawa,44.5,Serwis,Karta,Warszawa,Osobiste
+T0290,2026-05-21,Jedzenie na mieście,Lunch,123.68,Bar,BLIK,Kraków,Osobiste
+T0298,2026-05-21,Inne,Artykuły biurowe,70.85,Sklep papierniczy,Karta,Katowice,Osobiste
+T0321,2026-05-21,Jedzenie na mieście,Obiad,122.56,Restauracja,Karta,Wrocław,Wspólne
+T0337,2026-05-21,Zdrowie,Wizyta lekarska,222.77,Przychodnia,Karta,Opole,Osobiste
+T0287,2026-05-22,Zakupy spożywcze,Owoce i warzywa,114.99,Warzywniak,Karta,Opole,Osobiste
+T0299,2026-05-24,Jedzenie na mieście,Pizza,75.37,Pizzeria,Karta,Kraków,Osobiste
+T0311,2026-05-24,Transport,Bilet komunikacji,113.42,MPK,BLIK,Wrocław,Wspólne
+T0332,2026-05-24,Zakupy spożywcze,Pieczywo,205.61,Piekarnia,BLIK,Opole,Wspólne
+T0284,2026-05-26,Zdrowie,Artykuły higieniczne,188.45,Drogeria,Karta,Kraków,Wspólne
+T0339,2026-05-27,Jedzenie na mieście,Kawa,41.83,Kawiarnia,BLIK,Opole,Osobiste
+T0293,2026-05-28,Zakupy spożywcze,Owoce i warzywa,70.19,Warzywniak,BLIK,Warszawa,Wspólne
+T0313,2026-05-28,Transport,Bilet komunikacji,108.48,MPK,Karta,Katowice,Osobiste
+T0316,2026-05-28,Mieszkanie,Prąd,268.03,Dostawca energii,Karta,Warszawa,Osobiste
+T0309,2026-05-29,Jedzenie na mieście,Obiad,125.69,Restauracja,Karta,Warszawa,Wspólne
+T0312,2026-05-29,Odzież,Obuwie,376.22,Sklep obuwniczy,Gotówka,Kraków,Wspólne
+T0320,2026-05-29,Rozrywka,Abonament,100.64,Streaming,Karta,Kraków,Wspólne
+T0347,2026-05-29,Odzież,Ubrania,295.48,Sklep odzieżowy,Karta,Warszawa,Wspólne
+T0334,2026-05-31,Odzież,Ubrania,75.73,Sklep odzieżowy,Gotówka,Katowice,Osobiste
+T0382,2026-06-01,Rozrywka,Abonament,129.25,Streaming,Karta,Wrocław,Wspólne
+T0388,2026-06-01,Mieszkanie,Prąd,297.95,Dostawca energii,BLIK,Opole,Wspólne
+T0399,2026-06-01,Zakupy spożywcze,Zakupy spożywcze,119.26,Lidl,BLIK,Wrocław,Osobiste
+T0374,2026-06-02,Odzież,Obuwie,63.41,Sklep obuwniczy,BLIK,Wrocław,Osobiste
+T0413,2026-06-02,Zakupy spożywcze,Pieczywo,168.89,Piekarnia,Karta,Warszawa,Osobiste
+T0380,2026-06-03,Zakupy spożywcze,Zakupy spożywcze,234.76,Biedronka,BLIK,Warszawa,Osobiste
+T0395,2026-06-04,Jedzenie na mieście,Kawa,118.61,Kawiarnia,Gotówka,Katowice,Osobiste
+T0407,2026-06-04,Transport,Paliwo,92.66,Orlen,Karta,Kraków,Osobiste
+T0415,2026-06-04,Zakupy spożywcze,Zakupy spożywcze,173.36,Lidl,Karta,Warszawa,Wspólne
+T0405,2026-06-05,Zakupy spożywcze,Zakupy spożywcze,20.22,Lidl,Karta,Kraków,Wspólne
+T0418,2026-06-05,Transport,Paliwo,152.07,Orlen,Karta,Warszawa,Wspólne
+T0420,2026-06-05,Inne,Zakupy online,53.12,Sklep internetowy,Karta,Wrocław,Osobiste
+T0353,2026-06-06,Zakupy spożywcze,Owoce i warzywa,128.41,Warzywniak,BLIK,Warszawa,Osobiste
+T0383,2026-06-06,Zakupy spożywcze,Zakupy spożywcze,133.29,Lidl,BLIK,Wrocław,Osobiste
+T0393,2026-06-06,Zakupy spożywcze,Pieczywo,220.16,Piekarnia,Karta,Wrocław,Wspólne
+T0372,2026-06-07,Rozrywka,Bilet do kina,83.36,Kino,Karta,Warszawa,Osobiste
+T0390,2026-06-07,Zakupy spożywcze,Pieczywo,70.03,Piekarnia,BLIK,Kraków,Osobiste
+T0366,2026-06-08,Rozrywka,Abonament,134.41,Streaming,Gotówka,Katowice,Wspólne
+T0396,2026-06-08,Jedzenie na mieście,Obiad,85.05,Restauracja,Karta,Katowice,Wspólne
+T0397,2026-06-08,Inne,Artykuły biurowe,155.39,Sklep papierniczy,Karta,Kraków,Wspólne
+T0417,2026-06-08,Mieszkanie,Woda,145.77,Wodociągi,Gotówka,Kraków,Wspólne
+T0402,2026-06-09,Zakupy spożywcze,Zakupy spożywcze,276.93,Biedronka,Karta,Opole,Wspólne
+T0375,2026-06-10,Zakupy spożywcze,Pieczywo,67.12,Piekarnia,Karta,Opole,Wspólne
+T0377,2026-06-10,Zdrowie,Wizyta lekarska,229.54,Przychodnia,Karta,Katowice,Osobiste
+T0391,2026-06-10,Transport,Opłata parkingowa,91.28,Parking,BLIK,Opole,Wspólne
+T0357,2026-06-11,Mieszkanie,Woda,50.21,Wodociągi,BLIK,Wrocław,Osobiste
+T0385,2026-06-11,Zakupy spożywcze,Zakupy spożywcze,257.02,Auchan,Karta,Opole,Osobiste
+T0351,2026-06-12,Zakupy spożywcze,Zakupy spożywcze,76.85,Auchan,Przelew,Warszawa,Osobiste
+T0361,2026-06-12,Mieszkanie,Internet,102.42,Dostawca internetu,Karta,Warszawa,Wspólne
+T0378,2026-06-12,Mieszkanie,Woda,58.67,Wodociągi,Karta,Kraków,Wspólne
+T0411,2026-06-13,Zakupy spożywcze,Zakupy spożywcze,24.45,Lidl,Karta,Wrocław,Osobiste
+T0358,2026-06-14,Transport,Bilet kolejowy,128.09,PKP Intercity,BLIK,Katowice,Wspólne
+T0367,2026-06-14,Transport,Bilet kolejowy,77.16,PKP Intercity,Karta,Opole,Wspólne
+T0363,2026-06-15,Transport,Bilet komunikacji,177.96,MPK,Karta,Katowice,Wspólne
+T0376,2026-06-15,Transport,Bilet komunikacji,77.72,MPK,Karta,Katowice,Osobiste
+T0365,2026-06-16,Inne,Artykuły biurowe,107.92,Sklep papierniczy,BLIK,Opole,Wspólne
+T0373,2026-06-16,Zakupy spożywcze,Zakupy spożywcze,175.39,Lidl,Karta,Katowice,Osobiste
+T0398,2026-06-16,Zakupy spożywcze,Pieczywo,46.98,Piekarnia,BLIK,Kraków,Osobiste
+T0412,2026-06-16,Rozrywka,Wizyta,25.88,Kręgielnia,Karta,Katowice,Osobiste
+T0371,2026-06-17,Zakupy spożywcze,Owoce i warzywa,15.4,Warzywniak,Karta,Katowice,Wspólne
+T0394,2026-06-18,Rozrywka,Książka,108.15,Księgarnia,Karta,Katowice,Osobiste
+T0414,2026-06-18,Odzież,Ubrania,365.71,Sklep odzieżowy,Karta,Kraków,Osobiste
+T0362,2026-06-19,Rozrywka,Abonament,86.71,Streaming,Karta,Wrocław,Osobiste
+T0356,2026-06-20,Jedzenie na mieście,Kawa,48.53,Kawiarnia,Karta,Kraków,Wspólne
+T0368,2026-06-20,Mieszkanie,Czynsz,882.89,Spółdzielnia,Karta,Katowice,Osobiste
+T0416,2026-06-20,Zakupy spożywcze,Owoce i warzywa,17.26,Warzywniak,Karta,Opole,Osobiste
+T0419,2026-06-20,Transport,Bilet kolejowy,72.9,PKP Intercity,Gotówka,Katowice,Wspólne
+T0364,2026-06-21,Mieszkanie,Internet,95.21,Dostawca internetu,BLIK,Katowice,Wspólne
+T0369,2026-06-21,Inne,Artykuły biurowe,25.75,Sklep papierniczy,BLIK,Warszawa,Osobiste
+T0392,2026-06-21,Inne,Naprawa,50.69,Serwis,BLIK,Katowice,Wspólne
+T0359,2026-06-23,Zakupy spożywcze,Zakupy spożywcze,192.24,Biedronka,Karta,Opole,Wspólne
+T0384,2026-06-23,Jedzenie na mieście,Obiad,28.12,Restauracja,Przelew,Katowice,Wspólne
+T0404,2026-06-23,Zakupy spożywcze,Zakupy spożywcze,152.91,Lidl,Karta,Wrocław,Osobiste
+T0352,2026-06-24,Odzież,Obuwie,369.48,Sklep obuwniczy,BLIK,Wrocław,Wspólne
+T0354,2026-06-24,Transport,Paliwo,136.62,Orlen,Karta,Kraków,Wspólne
+T0355,2026-06-24,Zakupy spożywcze,Zakupy spożywcze,23.97,Auchan,Karta,Katowice,Osobiste
+T0370,2026-06-24,Jedzenie na mieście,Kawa,63.94,Kawiarnia,Karta,Warszawa,Wspólne
+T0401,2026-06-24,Zdrowie,Leki,220.7,Apteka,Karta,Opole,Osobiste
+T0360,2026-06-25,Transport,Paliwo,58.99,Orlen,Karta,Wrocław,Wspólne
+T0381,2026-06-25,Odzież,Obuwie,36.09,Sklep obuwniczy,Karta,Opole,Wspólne
+T0386,2026-06-25,Transport,Bilet kolejowy,89.09,PKP Intercity,BLIK,Opole,Osobiste
+T0387,2026-06-25,Jedzenie na mieście,Lunch,80.62,Bar,Karta,Wrocław,Osobiste
+T0406,2026-06-26,Jedzenie na mieście,Kawa,67.82,Kawiarnia,BLIK,Wrocław,Wspólne
+T0409,2026-06-26,Zakupy spożywcze,Zakupy spożywcze,50.95,Lidl,Karta,Warszawa,Wspólne
+T0400,2026-06-27,Zdrowie,Wizyta lekarska,127.28,Przychodnia,Gotówka,Kraków,Osobiste
+T0379,2026-06-29,Mieszkanie,Prąd,259.79,Dostawca energii,BLIK,Warszawa,Osobiste
+T0403,2026-06-29,Zakupy spożywcze,Pieczywo,193.04,Piekarnia,Karta,Kraków,Osobiste
+T0408,2026-06-29,Jedzenie na mieście,Pizza,124.15,Pizzeria,Przelew,Warszawa,Wspólne
+T0389,2026-06-30,Inne,Zakupy online,64.12,Sklep internetowy,Karta,Wrocław,Osobiste
+T0410,2026-06-30,Zakupy spożywcze,Pieczywo,108.83,Piekarnia,Karta,Katowice,Osobiste
