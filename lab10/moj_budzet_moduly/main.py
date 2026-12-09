@@ -11,7 +11,11 @@ MENU = '''========== MOJ BUDZET ==========
 ================================'''
 
 def main():
-    analiza = AnalizaWydatkow("wydatki_2026.csv")
+    try:
+        analiza = AnalizaWydatkow("wydatki_2026.csv")
+    except FileNotFoundError:
+        print("Nie znaleziono pliku z danymi.")
+        return None
 
     print(analiza.opis())
 
