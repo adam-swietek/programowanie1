@@ -2,7 +2,7 @@
 *.zip
 wyklady
 .DS_Store
-
+workshops
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
